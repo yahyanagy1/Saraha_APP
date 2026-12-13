@@ -1,0 +1,28 @@
+{
+  "name": "Saraha_app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "node --env-file=./config/.env --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "argon2": "^0.45.1",
+    "bcrypt": "^6.0.0",
+    "chalk": "^6.0.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "google-auth-library": "^11.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.10.2",
+    "multer": "^2.4.0",
+    "nanoid": "^6.0.2",
+    "nodemailer": "^10.1.1",
+    "redis": "^6.3.0",
+    "zod": "^4.6.5"
+  }
+}
